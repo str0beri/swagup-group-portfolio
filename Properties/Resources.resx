@@ -1,0 +1,559 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="gif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\gif.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="homepage bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\homepage bg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane hb txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane hb txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean pixel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean pixel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean skills" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean skills.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="From KlickPin CF Basilisk-Hotarubi en 2025 _ Ilustración japonesa Fotos de perfíl bonitas Diseño de movimientos" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\From KlickPin CF Basilisk-Hotarubi en 2025 _ Ilustración japonesa Fotos de perfíl bonitas Diseño de movimientos.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel details 2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel details 2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="swagup (1)2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\swagup (1)2.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="giffffff" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\giffffff.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane card" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane card.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao details11" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao details11.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="main bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\main bg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz hobbies" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz hobbies.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="signup text" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\signup text.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean details" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean details.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz hb txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz hb txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel details (2)1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel details (2)1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao card1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao card1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj hb" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj hb.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bg shane" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\bg shane.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel details (2)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel details (2).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean details 2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean details 2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="star icon (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\star icon (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="allpicswspike" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\allpicswspike.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao pixel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao pixel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel details2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel details2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz skills" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz skills.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj educ deets" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj educ deets.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj details" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj details.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane hobbies" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane hobbies.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao card" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao card.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="allpix gif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\allpix gif.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="txthelloshane" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\txthelloshane.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz card1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz card1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hobby gif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hobby gif.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj bg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj hb txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj hb txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz bg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel skills pic1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel skills pic1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj skills pic1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj skills pic1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="skills gif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\skills gif.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao educ pic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao educ pic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="MEDI CHECK (15) (2)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\MEDI CHECK (15) (2).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="chooseyourfightertxt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\chooseyourfightertxt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane card2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane card2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="all pics" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\all pics.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel skills" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel skills.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="eyeOpen" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\eyeOpen.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="GIF FINAL" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\GIF FINAL.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel bg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz pixel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz pixel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane pixel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane pixel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane card1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane card1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao details" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao details.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean hobbies" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean hobbies.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hello mariuz txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hello mariuz txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="abtme shane" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\abtme shane.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="swagup logo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\swagup logo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean educ pic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean educ pic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel skills pic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel skills pic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz msg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz msg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel hb txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel hb txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane educ deets" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane educ deets.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj card" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj card.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao bg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="guel educ deets" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\guel educ deets.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean skills pic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean skills pic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="DJ (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\DJ (1).png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="skull gif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\skull gif.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hello  miguel txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hello  miguel txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane skills" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane skills.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao educ" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao educ.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean msg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean msg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean card1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean card1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hpbg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hpbg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="first gif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\first gif.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel educ pic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel educ pic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean hb txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean hb txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="spike" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\spike.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="star icon1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\star icon1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="abtus letter" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\abtus letter.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel msg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel msg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="login text" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\login text.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj msg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj msg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="gif abt us" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\gif abt us.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz details 2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz details 2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hello simpao txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hello simpao txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hello dj txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hello dj txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane msg1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane msg1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="swagup logo1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\swagup logo1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel hobbies" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel hobbies.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz educ deets" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz educ deets.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="letterabtus" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\letterabtus.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="swagup" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\swagup.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="secondgif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\secondgif.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="abtme shane1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\abtme shane1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hpletter" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hpletter.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel card" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel card.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane details" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane details.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="secondgif1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\secondgif1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="swag pic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\swag pic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz card" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz card.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz skills2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz skills2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj educ pic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj educ pic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="chooseurfighter txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\chooseurfighter txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="txthelloshane1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\txthelloshane1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane bg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icon back" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icon back.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="swagup (1)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\swagup (1).gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj skills" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj skills.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane educ deets1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane educ deets1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="star icon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\star icon.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz details" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz details.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj details1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj details1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj hobbies" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj hobbies.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz educ pic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz educ pic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="swagup (1)1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\swagup (1)1.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="abtusletter" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\abtusletter.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane educ pic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane educ pic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="miguel pixel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\miguel pixel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao details1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao details1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="star icon2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\star icon2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="guel card" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\guel card.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="swagup (2)" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\swagup (2).gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="2nd gif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\2nd gif.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hello shane txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hello shane txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean educ deets" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean educ deets.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean bg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao hobbies" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao hobbies.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="hello sean txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\hello sean txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao hb txt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao hb txt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane msg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane msg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="turnback icon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\turnback icon.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="shane skills pic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\shane skills pic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao skills" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao skills.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="mariuz skills1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\mariuz skills1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="border" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\border.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj card1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj card1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj pixel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj pixel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="allpix" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\allpix.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="guel card1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\guel card1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao msg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao msg.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="dj skills pic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\dj skills pic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="simpao skills pic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\simpao skills pic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sean card" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sean card.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="eyeClose" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\eyeClose.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>

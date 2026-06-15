@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SWAGUP(IM101)", "SWAGUP(IM101)\SWAGUP(IM101).csproj", "{BBC6F03E-49BC-4981-A3BA-EAA40D0DF022}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBC6F03E-49BC-4981-A3BA-EAA40D0DF022}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBC6F03E-49BC-4981-A3BA-EAA40D0DF022}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBC6F03E-49BC-4981-A3BA-EAA40D0DF022}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBC6F03E-49BC-4981-A3BA-EAA40D0DF022}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77AB3229-25A8-4B61-A727-10DAAE4C09C4}
+	EndGlobalSection
+EndGlobal
